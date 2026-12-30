@@ -1,0 +1,21 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- [USER_HOME]\OneDrive\Desktop\Nexvia-Python-Capstones\B4-PY-01-PyFlow-Orchestrator\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: [USER_HOME]\OneDrive\Desktop\Nexvia-Python-Capstones\B4-PY-01-PyFlow-Orchestrator\B4-PY-01-PyFlow-Orchestrator
+plugins: anyio-4.17.0
+collecting ... collected 5 items
+
+tests/test_pyflow.py::test_graph_cycle_and_unknown PASSED                [ 20%]
+tests/test_pyflow.py::test_retry_parallel_backfill_pause PASSED          [ 40%]
+tests/test_pyflow.py::test_failure_alert_and_event PASSED                [ 60%]
+tests/test_pyflow.py::test_schedule PASSED                               [ 80%]
+tests/test_pyflow.py::test_active_pause_and_resume PASSED                [100%]
+
+============================== warnings summary ===============================
+..\.venv\Lib\site-packages\fastapi\testclient.py:1
+  [USER_HOME]\OneDrive\Desktop\Nexvia-Python-Capstones\B4-PY-01-PyFlow-Orchestrator\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 5 passed, 1 warning in 8.50s =========================
+

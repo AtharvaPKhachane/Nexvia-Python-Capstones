@@ -1,0 +1,1 @@
+{"id":"daily-etl","name":"Daily sales pipeline","interval_seconds":0,"event":"sales.ready","tasks":[{"id":"extract","action":"extract"},{"id":"transform","action":"transform","upstream":["extract"]},{"id":"quality","action":"flaky","upstream":["extract"],"retries":2,"backoff":1},{"id":"publish","action":"load","upstream":["transform","quality"]}]}
