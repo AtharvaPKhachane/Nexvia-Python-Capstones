@@ -1,0 +1,53 @@
+{
+  "pyflow": {
+    "state": "success",
+    "retry_attempts": 2,
+    "duration_seconds": 2.511384
+  },
+  "dataharvest": {
+    "static_first_records": 3,
+    "static_second_records": 4,
+    "static_changes": [
+      {
+        "key": "A",
+        "kind": "updated",
+        "fields": [
+          "price"
+        ],
+        "before": {
+          "key": "A",
+          "title": "Wireless mouse",
+          "price": 19.99,
+          "currency": "USD",
+          "url": "http://localhost:8002/fixture/static",
+          "source_id": "demo-static",
+          "normalized_title": "wireless mouse"
+        },
+        "after": {
+          "key": "A",
+          "title": "Wireless mouse",
+          "price": 29.99,
+          "currency": "USD",
+          "url": "http://localhost:8002/fixture/static"
+        }
+      },
+      {
+        "key": "D",
+        "kind": "new",
+        "after": {
+          "key": "D",
+          "title": "Laptop stand",
+          "price": 35.0,
+          "currency": "USD",
+          "url": "http://localhost:8002/fixture/static"
+        }
+      }
+    ],
+    "static_bytes": 915,
+    "dynamic_state": "success",
+    "dynamic_records": 4,
+    "dynamic_error": null,
+    "dynamic_bytes": 654
+  },
+  "browser_errors": []
+}

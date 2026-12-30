@@ -1,0 +1,21 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- [USER_HOME]\OneDrive\Desktop\B4-PY-02-DataHarvest\B4-PY-02-DataHarvest\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: [USER_HOME]\OneDrive\Desktop\B4-PY-02-DataHarvest\B4-PY-02-DataHarvest
+plugins: anyio-4.16.0
+collecting ... collected 5 items
+
+tests/test_harvest.py::test_schema_permissions PASSED                    [ 20%]
+tests/test_harvest.py::test_parse_dedup_change_quality PASSED            [ 40%]
+tests/test_harvest.py::test_robots PASSED                                [ 60%]
+tests/test_harvest.py::test_api_security_pagination_csv PASSED           [ 80%]
+tests/test_harvest.py::test_scheduled_crawl_and_snapshot PASSED          [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  [USER_HOME]\OneDrive\Desktop\B4-PY-02-DataHarvest\B4-PY-02-DataHarvest\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 5 passed, 1 warning in 1.73s =========================
+

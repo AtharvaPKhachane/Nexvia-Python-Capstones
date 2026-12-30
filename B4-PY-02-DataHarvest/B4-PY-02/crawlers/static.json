@@ -1,0 +1,1 @@
+{"id":"catalog-example","name":"Controlled catalog","urls":["http://localhost:8002/fixture/static"],"mode":"static","item_selector":".product","title_selector":".title","price_selector":".price","terms_confirmed":true,"currency":"USD","interval_seconds":0,"delay_seconds":1}

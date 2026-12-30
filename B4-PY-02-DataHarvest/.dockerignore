@@ -1,0 +1,8 @@
+ui/node_modules
+.git
+**/__pycache__
+*.db
+.pytest_cache
+.venv
+demos
+**/screenshots

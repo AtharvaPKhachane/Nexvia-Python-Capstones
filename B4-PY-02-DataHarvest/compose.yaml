@@ -1,0 +1,57 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: capstone
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-demo-password}
+      POSTGRES_DB: capstone
+    volumes:
+    - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U capstone
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - ping
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  dataharvest:
+    build: .
+    command: uvicorn dataharvest.api:create_app --factory --host 0.0.0.0 --port 8002
+    environment: &id001
+      DATABASE_URL: postgresql://capstone:${POSTGRES_PASSWORD:-local-demo-password}@postgres:5432/capstone
+      API_KEY: ${API_KEY:-local-demo-key}
+      REDIS_URL: redis://redis:6379/0
+      DEMO_BASE_URL: http://dataharvest:8002
+      CRAWL_EXECUTOR: celery
+      CRAWL_ALLOWED_ORIGINS: ${CRAWL_ALLOWED_ORIGINS:-}
+      CRAWL_PROXY: ${CRAWL_PROXY:-}
+    ports:
+    - 127.0.0.1:8002:8002
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  crawler-worker:
+    build: .
+    command: celery -A dataharvest.worker:app worker --loglevel=INFO --concurrency=1
+    environment: *id001
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      dataharvest:
+        condition: service_started
+volumes:
+  postgres_data: null

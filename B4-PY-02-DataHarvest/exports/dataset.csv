@@ -1,0 +1,9 @@
+source_id,key,title,normalized_title,price,currency,url
+demo-dynamic,A,Wireless mouse,wireless mouse,29.99,USD,http://localhost:8002/fixture/dynamic
+demo-dynamic,B,Keyboard,keyboard,49.5,USD,http://localhost:8002/fixture/dynamic
+demo-dynamic,C,USB hub,usb hub,24.0,USD,http://localhost:8002/fixture/dynamic
+demo-dynamic,D,Laptop stand,laptop stand,35.0,USD,http://localhost:8002/fixture/dynamic
+demo-static,A,Wireless mouse,wireless mouse,29.99,USD,http://localhost:8002/fixture/static
+demo-static,B,Keyboard,keyboard,49.5,USD,http://localhost:8002/fixture/static
+demo-static,C,USB hub,usb hub,24.0,USD,http://localhost:8002/fixture/static
+demo-static,D,Laptop stand,laptop stand,35.0,USD,http://localhost:8002/fixture/static

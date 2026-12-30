@@ -1,0 +1,1 @@
+The test results and milestone matrix in this folder are preserved from the original combined repository, including both projects. Only the applicable project is packaged here. Tests were not rerun during archive separation; Docker integrations remain unverified.
