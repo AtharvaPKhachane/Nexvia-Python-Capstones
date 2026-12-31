@@ -36,3 +36,20 @@ The production frontend build is already included; Node is not needed to start t
 
 ## Details
 See B4-PY-02/README.md and B4-PY-02/docs/API.md. The original combined test evidence is retained in docs/ (it includes both projects); tests were not rerun when packaging these two archives. Read docs/SUBMISSION-CHECKLIST.md. Nexvia requires a single final public repository URL containing both projects; these standalone archives are for separate development.
+
+
+## Local Deployment Verification — 30 December 2026
+
+- Automated tests: 5 passed, 0 failed in 1.73 seconds.
+- FastAPI backend, Celery worker, PostgreSQL and Redis
+  containers successfully started using Docker Compose.
+- Static and dynamic crawler tasks completed successfully.
+- PostgreSQL persistence verified.
+- CSV and JSON demonstration exports each contained 8 records.
+- Scheduled crawling at 30-second intervals verified.
+- Change detection and anomaly reporting demonstrated.
+
+Actual verification evidence is available in the docs folder.
+
+Production-scale crawling and external proxy integration
+remain unverified.
